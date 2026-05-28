@@ -1,0 +1,51 @@
+product_id,name,category,price,stock_quantity,is_active
+PROD001,SigmaPay Basic,Payments,2338.5,164,True
+PROD002,SigmaPay Pro,Lending,1985.0,257,True
+PROD003,SigmaPay Business,Insurance,1968.69,193,True
+PROD004,QuickLoan 50K,Investments,4964.19,161,True
+PROD005,QuickLoan 2L,Transfers,4167.18,212,True
+PROD006,QuickLoan 5L,Cards,2873.05,361,True
+PROD007,QuickLoan 10L,Savings,4870.65,476,True
+PROD008,Term Insurance Plus,Business,2533.96,472,True
+PROD009,Health Shield,Crypto,3901.13,127,True
+PROD010,Motor Cover,NRI,1826.37,335,True
+PROD011,Travel Insurance,Payments,1328.07,396,True
+PROD012,SIP Starter 1K,Lending,3329.99,439,True
+PROD013,SIP Pro 5K,Insurance,576.1,331,True
+PROD014,MutualFund Direct,Investments,1613.77,235,True
+PROD015,Index Fund,Transfers,1887.82,77,True
+PROD016,Gold Savings Digital,Cards,1546.04,392,True
+PROD017,Fixed Deposit 1Y,Savings,1083.89,412,True
+PROD018,Fixed Deposit 3Y,Business,4860.3,281,True
+PROD019,UPI Turbo,Crypto,1435.38,94,True
+PROD020,Bharat QR Pro,NRI,4140.98,256,False
+PROD021,International UPI,Payments,1546.19,455,True
+PROD022,Credit Card Rewards,Lending,664.33,48,True
+PROD023,Credit Card Cashback,Insurance,4835.85,450,True
+PROD024,Debit Card Premium,Investments,3404.59,213,False
+PROD025,Forex Card,Transfers,4042.48,197,True
+PROD026,Prepaid Travel Card,Cards,2033.42,145,True
+PROD027,PayLater 30,Savings,2328.45,354,True
+PROD028,PayLater 90,Business,1384.59,205,True
+PROD029,BNPL Lite,Crypto,4707.43,65,True
+PROD030,RD Monthly 2K,NRI,2410.24,327,True
+PROD031,RD Monthly 5K,Payments,2850.9,478,True
+PROD032,Savings Account Pro,Lending,3273.5,335,True
+PROD033,Current Account Business,Insurance,4556.0,164,True
+PROD034,Payroll API,Investments,671.71,33,False
+PROD035,Collections Suite,Transfers,1591.39,262,True
+PROD036,Remittance Plus,Cards,1250.52,285,True
+PROD037,NRI Account,Savings,2322.85,353,False
+PROD038,NRI Fixed Deposit,Business,3512.77,286,True
+PROD039,Personal Loan 1L,Crypto,3737.12,89,True
+PROD040,Home Loan Assist,NRI,3309.12,436,True
+PROD041,Car Loan Fast,Payments,2099.77,497,True
+PROD042,Education Loan,Lending,3482.38,121,True
+PROD043,Supply Chain Finance,Insurance,4757.72,447,True
+PROD044,Bitcoin Wallet,Investments,4906.55,198,True
+PROD045,Crypto SIP,Transfers,4891.43,193,True
+PROD046,Stablecoin Savings,Cards,1451.82,72,False
+PROD047,CreditBoost,Savings,4138.54,56,True
+PROD048,ScoreTracker,Business,3244.35,315,False
+PROD049,NPS Lite,Crypto,347.83,180,True
+PROD050,ELSS Fund,NRI,717.03,299,True
